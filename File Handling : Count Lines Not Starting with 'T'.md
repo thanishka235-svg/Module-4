@@ -16,10 +16,8 @@ To write a Python program that counts the number of lines in a text file `story.
 
 
 ## Output
-The sun rose over the hills.
-A small bird sang on a branch.
-Trees swayed gently in the breeze.
-She walked along the quiet path.
+<img width="321" height="147" alt="Screenshot 2026-12-19 210718" src="https://github.com/user-attachments/assets/887843ae-3b3e-4e49-ac0b-2b53d38249d1" />
+
 
 Number of lines not starting with 'T': 2
 
